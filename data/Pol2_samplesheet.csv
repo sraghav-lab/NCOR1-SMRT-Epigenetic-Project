@@ -1,0 +1,13 @@
+SampleID,Tissue,Batch,Condition,Treatment,Replicate
+SMRT_ctrl_CpG_6h_pol2_rep1,DC,Batch1,ctrl,CpG,1
+SMRT_ctrl_CpG_6h_pol2_rep2,DC,Batch1,ctrl,CpG,2
+SMRT_ctrl_Uns_pol2_rep1,DC,Batch1,ctrl,Uns,1
+SMRT_ctrl_Uns_pol2_rep2,DC,Batch1,ctrl,Uns,2
+SMRT_KD_CpG_6h_pol2_rep1,DC,Batch1,SMRT_KD,CpG,1
+SMRT_KD_CpG_6h_pol2_rep2,DC,Batch1,SMRT_KD,CpG,2
+SMRT_KD_Uns_pol2_rep1,DC,Batch1,SMRT_KD,Uns,1
+SMRT_KD_Uns_pol2_rep2,DC,Batch1,SMRT_KD,Uns,2
+NCOR1_ctrl_Uns_pol2_rep1,DC,Batch2,ctrl,Uns,1
+NCOR1_KD_Uns_pol2_rep1,DC,Batch2,NCOR1_KD,Uns,1
+NCOR1_ctrl_CpG_6h_pol2_rep1,DC,Batch2,ctrl,CpG,1
+NCOR1_KD_CpG_6h_pol2_rep1,DC,Batch2,NCOR1_KD,CpG,1
